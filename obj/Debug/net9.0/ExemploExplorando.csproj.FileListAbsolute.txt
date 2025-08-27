@@ -1,0 +1,17 @@
+C:\Projetos\Cs\ExemploExplorando\bin\Debug\net9.0\ExemploExplorando.exe
+C:\Projetos\Cs\ExemploExplorando\bin\Debug\net9.0\ExemploExplorando.deps.json
+C:\Projetos\Cs\ExemploExplorando\bin\Debug\net9.0\ExemploExplorando.runtimeconfig.json
+C:\Projetos\Cs\ExemploExplorando\bin\Debug\net9.0\ExemploExplorando.dll
+C:\Projetos\Cs\ExemploExplorando\bin\Debug\net9.0\ExemploExplorando.pdb
+C:\Projetos\Cs\ExemploExplorando\obj\Debug\net9.0\ExemploExplorando.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\Cs\ExemploExplorando\obj\Debug\net9.0\ExemploExplorando.AssemblyInfoInputs.cache
+C:\Projetos\Cs\ExemploExplorando\obj\Debug\net9.0\ExemploExplorando.AssemblyInfo.cs
+C:\Projetos\Cs\ExemploExplorando\obj\Debug\net9.0\ExemploExplorando.csproj.CoreCompileInputs.cache
+C:\Projetos\Cs\ExemploExplorando\obj\Debug\net9.0\ExemploExplorando.dll
+C:\Projetos\Cs\ExemploExplorando\obj\Debug\net9.0\refint\ExemploExplorando.dll
+C:\Projetos\Cs\ExemploExplorando\obj\Debug\net9.0\ExemploExplorando.pdb
+C:\Projetos\Cs\ExemploExplorando\obj\Debug\net9.0\ExemploExplorando.genruntimeconfig.cache
+C:\Projetos\Cs\ExemploExplorando\obj\Debug\net9.0\ref\ExemploExplorando.dll
+C:\Projetos\Cs\ExemploExplorando\bin\Debug\net9.0\Newtonsoft.Json.dll
+C:\Projetos\Cs\ExemploExplorando\obj\Debug\net9.0\ExemploExplorando.csproj.AssemblyReference.cache
+C:\Projetos\Cs\ExemploExplorando\obj\Debug\net9.0\ExemploE.B7F01285.Up2Date
